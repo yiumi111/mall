@@ -1,0 +1,9 @@
+diff --git a/.gitignore b/.gitignore
+index 5d4af4b..e3367d7 100644
+--- a/.gitignore
++++ b/.gitignore
+@@ -10,3 +10,4 @@ target/
+ .classpath
+ .project
+ 1
++2
